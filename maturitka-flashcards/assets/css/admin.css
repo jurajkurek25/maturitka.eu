@@ -1,0 +1,92 @@
+/* Admin Styles for Flashcards */
+
+.maturitka-flashcard-fields p {
+    margin-bottom: 20px;
+}
+
+.maturitka-flashcard-fields label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.maturitka-flashcard-fields textarea {
+    resize: vertical;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+
+.maturitka-flashcard-fields .description {
+    display: block;
+    margin-top: 6px;
+    font-style: italic;
+    color: #666;
+}
+
+.maturitka-flashcard-settings p {
+    margin-bottom: 15px;
+}
+
+.maturitka-flashcard-settings label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.maturitka-flashcard-settings input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+/* Help Page */
+.wrap .card {
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.wrap .card h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.wrap .card h3 {
+    margin-top: 25px;
+    color: #23282d;
+}
+
+.wrap .card pre {
+    background: #f5f5f5;
+    padding: 15px;
+    border-radius: 4px;
+    overflow-x: auto;
+    border-left: 4px solid #2271b1;
+}
+
+.wrap .card code {
+    background: #f5f5f5;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-family: Monaco, Consolas, "Courier New", monospace;
+}
+
+.wrap .card pre code {
+    background: transparent;
+    padding: 0;
+}
+
+.wrap .card table {
+    margin-top: 15px;
+}
+
+.wrap .card table th,
+.wrap .card table td {
+    padding: 12px;
+}
+
+.wrap .card ol,
+.wrap .card ul {
+    margin-left: 20px;
+}
+
+.wrap .card ol li,
+.wrap .card ul li {
+    margin-bottom: 8px;
+}
